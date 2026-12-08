@@ -127,7 +127,7 @@ function apply(value) {
   for (const [id, entry] of items) {
     if (!current.has(id)) { entry.node.remove(); items.delete(id); }
   }
-  for (const item of value.items.slice().reverse()) {
+  for (const item of value.items.toReversed()) {
     if (items.has(item.id) || !current.has(item.id)) continue;
     const node = render(item);
     const next = [...list.children].find(child => Number(child.dataset.id) < item.id);
