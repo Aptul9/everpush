@@ -23,5 +23,5 @@
   <div id="empty-state" class="empty-state" hidden><div class="empty-icon"><svg><use href="#i-push"/></svg></div><h3>Ancora niente qui.</h3><p>Scrivi un testo o trascina un file: comparirà su tutti i tuoi dispositivi.</p></div>
   <footer class="panel-footer"><span>EVER<b>PUSH</b></span><span>Aggiornato in tempo reale</span></footer>
 </main>
-<dialog id="drive-dialog"><form method="dialog"><div class="small-icon"><svg><use href="#i-file"/></svg></div><h2>File oltre 10 MB</h2><p id="drive-name"></p><p class="muted">EverPush accetta file fino a 10 MB. Per quelli più grandi usa EverDrive.</p><div class="dialog-actions"><button value="cancel" class="secondary">Chiudi</button><a class="primary" href="{{ drive_url }}" target="_blank" rel="noopener noreferrer" data-testid="open-drive">Apri EverDrive</a></div></form></dialog>
+<dialog id="drive-dialog" aria-labelledby="drive-title"><form method="dialog"><div class="small-icon"><svg><use href="#i-file"/></svg></div><h2 id="drive-title">File oltre 10 MB</h2><p id="drive-name"></p><p class="muted">EverPush accetta file fino a 10 MB. Per quelli più grandi usa EverDrive.</p><div class="dialog-actions"><button value="cancel" class="secondary">Chiudi</button><a class="primary" href="{{ drive_url }}" target="_blank" rel="noopener noreferrer" data-testid="open-drive">Apri EverDrive</a></div></form></dialog>
 {% endblock %}
